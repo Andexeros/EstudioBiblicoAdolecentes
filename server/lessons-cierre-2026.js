@@ -1,0 +1,67 @@
+const source = 'Clase Salvado fuí_20261208_212056_0000_261208_212250.pdf';
+const passages = [
+  ['Génesis 3:8–10', 'Adán se esconde después de desobedecer'],
+  ['Romanos 5:12', 'El pecado y la muerte alcanzan a la humanidad'],
+  ['Levítico 4', 'La ofrenda por el pecado'],
+  ['Levítico 5–6', 'La ofrenda por la culpa y la reparación del daño'],
+  ['Levítico 1', 'El holocausto como entrega a Dios'],
+  ['Levítico 16', 'El Día de la Expiación'],
+  ['Salmos 51:17', 'Dios recibe al corazón contrito y humillado'],
+  ['Hebreos 9:12', 'Cristo obtiene eterna redención por su propia sangre'],
+  ['Romanos 5:12–21', 'De la condenación en Adán a la vida en Cristo'],
+  ['Romanos 8:15', 'El Espíritu de adopción: hijos que llaman Padre a Dios'],
+  ['1 Juan 2:1', 'Jesucristo, nuestro abogado ante el Padre'],
+  ['2 Corintios 5:18', 'Dios nos reconcilió consigo por Cristo'],
+];
+
+export const lessonSalvado = {
+  id: 'salvado-fui', name: 'Salvado fui', category: 'Salvación y reconciliación',
+  headline: ['Su sangre nos limpia.', 'Su gracia nos da vida.'],
+  description: 'De Adán a Cristo: reconocer el pecado, comprender el valor de su sacrificio y vivir como hijos reconciliados con Dios.',
+  summary: 'Rescatados del pecado. Recibidos por el Padre.',
+  storyTitle: 'Adán se escondió. ¿Qué hacemos cuando fallamos?',
+  story: 'Después de desobedecer, Adán oyó la voz de Dios y se escondió. El miedo y la vergüenza habían cambiado su manera de acercarse a Él. También nosotros podemos escondernos, justificarnos o culpar a otros cuando fallamos. El pecado tiene consecuencias: por Adán entraron el pecado y la muerte en el mundo. La historia bíblica nos lleva desde esa ruptura hasta la obra de Cristo. Los sacrificios de Israel mostraban la gravedad del pecado y la necesidad de expiación; Jesús entró una vez para siempre por su propia sangre y obtuvo eterna redención. En Él encontramos perdón y reconciliación para volver al Padre con un corazón arrepentido.',
+  timeline: [
+    { title: 'La desobediencia y el escondite', text: 'Adán tiene miedo y se esconde. Reconocer nuestra falta es el comienzo de una respuesta sincera ante Dios.', ref: 'Génesis 3:8–10' },
+    { title: 'El pecado tiene consecuencias', text: 'La desobediencia afecta nuestra relación con Dios. Romanos muestra cómo el pecado y la muerte se extendieron a la humanidad.', ref: 'Romanos 5:12' },
+    { title: 'Los sacrificios de Israel', text: 'Las ofrendas y el Día de la Expiación enseñaban al pueblo a tomar en serio el pecado y su necesidad de limpieza delante de Dios.', ref: 'Levítico 16' },
+    { title: 'Una vez para siempre', text: 'Cristo se entregó por nosotros. Su propia sangre es el fundamento de una redención eterna.', ref: 'Hebreos 9:12' },
+    { title: 'Reconciliados con el Padre', text: 'Por Cristo recibimos una nueva relación con Dios y el llamado a vivir y compartir la reconciliación.', ref: '2 Corintios 5:18' },
+  ],
+  points: [
+    { title: 'Dejemos de escondernos.', text: 'Cuando fallamos, podemos intentar huir, poner excusas o señalar al otro. Presentemos nuestra vida ante Dios con verdad y reconozcamos lo que necesitamos cambiar.', ref: 'Génesis 3:8–10' },
+    { title: 'Tomemos en serio de qué fuimos salvados.', text: 'El pecado trae culpa, condenación y muerte. Comprender nuestra necesidad nos ayuda a valorar profundamente el rescate que recibimos en Cristo.', ref: 'Romanos 5:12–21' },
+    { title: 'Dios mira el corazón.', text: 'Un acto religioso puede convertirse en costumbre si no hay arrepentimiento. Dios recibe al corazón contrito y humillado: acerquémonos con sinceridad y disposición para volver a Él.', ref: 'Salmos 51:17' },
+    { title: 'El sacrificio de Cristo tiene valor eterno.', text: 'Jesús obtuvo eterna redención por su propia sangre. Su entrega fue una vez para siempre. Recordarla nos mueve a la gratitud, al arrepentimiento y a una vida que honra lo que hizo por nosotros.', ref: 'Hebreos 9:12' },
+    { title: 'En Cristo recibimos una nueva realidad.', text: 'La clase reúne seis regalos de su obra: perdón, justificación, limpieza, acceso al Padre, victoria y vida eterna. En lugar de permanecer bajo la condenación, por la fe recibimos la justicia y la vida que vienen de Cristo.', ref: 'Romanos 5:12–21' },
+    { title: 'Podemos acercarnos como hijos.', text: 'El Espíritu de adopción nos permite llamar Padre a Dios. La reconciliación transforma nuestra relación con Él: podemos acercarnos con confianza y vivir como parte de su familia.', ref: 'Romanos 8:15' },
+    { title: 'Si volvemos a fallar, volvamos a Cristo.', text: 'La enseñanza nos llama a no pecar y nos recuerda que Jesucristo es nuestro abogado ante el Padre. Reconocer la falta y buscar su perdón es distinto de usar su gracia como excusa para seguir igual.', ref: '1 Juan 2:1' },
+    { title: 'Respondamos con una vida reconciliada.', text: 'Dios nos reconcilió consigo por Cristo y nos confió el ministerio de la reconciliación. Nuestra gratitud se expresa al vivir cerca de Él y compartir con otros lo que recibimos.', ref: '2 Corintios 5:18' },
+  ],
+  extraTitle: 'Del sacrificio a la vida nueva',
+  extra: [
+    { title: 'Los sacrificios y el corazón', items: [
+      { title: 'Ofrenda por el pecado', text: 'Enseñaba la necesidad de expiación y limpieza por el pecado cometido.', ref: 'Levítico 4' },
+      { title: 'Ofrenda por la culpa', text: 'Incluía reconocer la culpa y reparar el daño causado cuando correspondía.', ref: 'Levítico 5–6' },
+      { title: 'Holocausto', text: 'Expresaba entrega y dedicación a Dios.', ref: 'Levítico 1' },
+      { title: 'Día de la Expiación', text: 'El pueblo recordaba su necesidad de purificación delante de Dios.', ref: 'Levítico 16' },
+      { title: 'Una respuesta sincera', text: 'La práctica religiosa necesita un corazón arrepentido. Dios no desprecia al corazón contrito y humillado.', ref: 'Salmos 51:17' },
+    ] },
+    { title: 'De Adán a Cristo', items: [
+      { title: 'Desobediencia y obediencia', text: 'Romanos contrapone la desobediencia de Adán con la obediencia de Cristo.', ref: 'Romanos 5:12–21' },
+      { title: 'Condenación y justificación', text: 'El pecado trae condenación; en Cristo recibimos justificación por la fe.', ref: 'Romanos 5:12–21' },
+      { title: 'Muerte y vida', text: 'La muerte alcanzó a la humanidad. En Cristo encontramos la gracia que conduce a la vida eterna.', ref: 'Romanos 5:12–21' },
+    ] },
+    { title: 'Una gratitud que se convierte en alabanza', items: [
+      { title: 'Recordá de dónde te rescató', text: 'Pensá en el valor de su entrega y en lo que significa recibir eterna redención.', ref: 'Hebreos 9:12' },
+      { title: 'Acercate al Padre', text: 'Orá con sinceridad, reconocé tus faltas y agradecé que en Cristo sos recibido como hijo.', ref: 'Romanos 8:15' },
+      { title: 'Respondé con tu vida', text: 'Alabar también es vivir agradecido, cuidar nuestra relación con Dios y compartir su reconciliación.', ref: '2 Corintios 5:18' },
+    ] },
+  ],
+  conclusionTitle: 'Perdonado. Reconciliado. Hijo de Dios.',
+  conclusion: 'La sangre de Cristo tiene un valor que no podemos tratar como una costumbre vacía. Su entrega nos rescata del pecado y nos abre una relación nueva con Dios. Podemos reconocer nuestras faltas sin escondernos y acercarnos al Padre con arrepentimiento y gratitud. Cerramos el año recordando de quién viene nuestra salvación y respondiendo con una alabanza que también se vea en nuestra vida.',
+  application: 'Tomate un momento para reconocer delante de Dios aquello que venís escondiendo o justificando. Pedile perdón con sinceridad, agradecé por la entrega de Cristo y elegí una respuesta concreta de obediencia. ¿Qué cambia esta semana si vivís recordando que fuiste perdonado y reconciliado?',
+  anchor: { reference: '2 Corintios 5:18', text: 'Y todo esto proviene de Dios, quien nos reconcilió consigo mismo por Cristo, y nos dio el ministerio de la reconciliación.' },
+  color: '#ebcd8b', art: ['i', 0], symbol: 'cruz dorada con un paño blanco y una cadena rota a sus pies', artWord: 'REDENCIÓN', artCaption: 'Su entrega. Nuestra vida nueva.', minutes: 6,
+  references: passages.map(([label, topic]) => ({ label, topic, sources: [source] })), sourceFiles: [source],
+};

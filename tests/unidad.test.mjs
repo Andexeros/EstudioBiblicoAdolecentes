@@ -4,11 +4,11 @@ import { readFile } from 'node:fs/promises';
 import { lessonUnidad } from '../server/lessons-unidad-2026.js';
 import { studyForGroup, studyLessons } from '../server/studies.js';
 
-test('La unidad opens all three groups from one shared study without duplicating content', () => {
+test('La unidad remains in all three groups from one shared study without duplicating content', () => {
   assert.equal(studyLessons.filter(lesson => lesson.id === lessonUnidad.id).length, 1);
-  for (const [group, total] of [['adolescentes', 19], ['intermedio', 15], ['grande', 15]]) {
+  for (const [group, total] of [['adolescentes', 20], ['intermedio', 17], ['grande', 17]]) {
     const study = studyForGroup(group);
-    assert.equal(study.lessons[0], lessonUnidad);
+    assert.equal(study.lessons.find(l => l.id === 'la-unidad'), lessonUnidad);
     assert.equal(study.lessons.length, total);
     assert.equal(study.lessons.filter(lesson => lesson.id === lessonUnidad.id).length, 1);
     assert.equal(study.collection.id, '2026');
